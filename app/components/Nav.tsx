@@ -6,11 +6,7 @@ export default function Nav() {
     { name: "Gen II - Johto", path: "/gen2" },
     { name: "Gen III - Hoenn", path: "/gen3" },
     { name: "Gen IV - Sinnoh", path: "/gen4" },
-    { name: "Gen V - Unova", path: "/gen5" },
-    { name: "Gen VI - Kalos", path: "/gen6" },
-    { name: "Gen VII - Alola", path: "/gen7" },
-    { name: "Gen VIII - Galar", path: "/gen8" },
-    { name: "Gen IX - Paldea", path: "/gen9" },
+
   ];
 
   return (
